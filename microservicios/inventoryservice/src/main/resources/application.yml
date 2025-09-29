@@ -1,0 +1,11 @@
+spring:
+  r2dbc:
+    url: r2dbc:postgresql://postgres:5432/inventorydb
+    username: postgres
+    password: admin
+  sql:
+    init:
+      mode: always
+
+server:
+  port: 8083
